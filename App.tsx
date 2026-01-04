@@ -1,6 +1,7 @@
 
 import React, { useState, useMemo, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
+import { Analytics } from '@vercel/analytics/react';
 import { 
   Search, 
   ShieldCheck,  
@@ -474,6 +475,7 @@ const App: React.FC = () => {
           </span>
         </footer>
       )}
+      <Analytics />
     </div>
   );
 };
